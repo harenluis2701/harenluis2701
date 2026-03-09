@@ -5,7 +5,7 @@
 
 saldo = 1000
 
-pin_secreto = "1234"
+pin_secreto = "0431"
 intentos = 3
 ingreso_exitoso = False
 
