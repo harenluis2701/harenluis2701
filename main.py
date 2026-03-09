@@ -1,3 +1,8 @@
+#CARLOS CASTRO
+#HAREN SILVA
+#MARIA NORIEGA
+#CLAN 8 COHORTE 5
+
 saldo = 1000
 
 pin_secreto = "1234"
