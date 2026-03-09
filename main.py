@@ -4,7 +4,7 @@ pin_secreto = "1234"
 intentos = 3
 ingreso_exitoso = False
 
-print("--- Bienvenido al Cajero ---")
+print("--- Bienvenido a TechBank Riwi Digital ---")
 
 while intentos > 0:
     pin = input("Ingresa tu PIN de 4 números: ")
